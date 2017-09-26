@@ -1,0 +1,9 @@
+
+We will begin by creating a Droplet, which is what DigitalOcean calls servers. We will use Docker to deploy the application and its dependencies with only a few commands. 
+
+1. To begin, log into DigitalOcean, select the green "Create" button in the upper right-hand corner, then select 'Droplet'.
+2. On the next page, select 'One-click apps', then 'Docker 17.05.0-ce on 16.04'. Scrolling down, you can select the $5/mo. server. Next, choose a datacenter region, you can choose one of the New York or San Francisco regions -- it really doesn't make much of a difference. Scroll down to the bottom, and give your droplet a name! (Something like `digital-professors`). You can click the large green 'Create' button at the bottom. 
+3. You will be returned to the initial page. You should see a blue status bar slowly completing next to your new droplet. Once it's done, click on the droplet name and view your droplet's settings. Click 'Access' on the left side, then the blue 'Launch console' button.
+4. In the pop-up, log in using the username `root` and the password that was emailed to you by DigitalOcean. You will be immediately prompted to create a new password. You should put this somewhere you will remember it, but you won't need it often, if at all.
+5. Once you've successfully logged in, enter the command `git clone https://github.com/zachzundel/digitalprofessors && cd digitalprofessors`. This will download the deployment instructions and move into the directory that contains them. To spin up your application, run `docker-compose up -d`. The process may take a few minutes, but when it's done, your application will be live. You can close out of the terminal window now!
+6. Go to the IP address shown in the droplet dashboard. You will see a form to set up the administrator account for the account. Once you've created the account, you should be good to go!
